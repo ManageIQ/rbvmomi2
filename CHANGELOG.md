@@ -4,6 +4,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [3.11.1] - 2026-12-02
+### Added
+- Update vmodl.db for vcf 9.1.2.0 ([#110](https://github.com/ManageIQ/rbvmomi2/pull/110))
+
 ## [3.11.0] - 2026-10-08
 ### Added
 - Add VCF 9.1 support ([#98](https://github.com/ManageIQ/rbvmomi2/pull/98))
@@ -92,7 +96,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 - Fix unescaped characters in Datastore URLs ([#183](https://github.com/vmware/rbvmomi/pull/183))
 - Improve #to_json behavior on RbVmomi Objects ([#185](https://github.com/vmware/rbvmomi/pull/185))
 
-[Unreleased]: https://github.com/ManageIQ/rbvmomi2/compare/v3.11.0...HEAD
+[Unreleased]: https://github.com/ManageIQ/rbvmomi2/compare/v3.11.1...HEAD
+[3.11.1]: https://github.com/ManageIQ/rbvmomi2/compare/v3.11.0...v3.11.1
 [3.11.0]: https://github.com/ManageIQ/rbvmomi2/compare/v3.10.0...v3.11.0
 [3.10.0]: https://github.com/ManageIQ/rbvmomi2/compare/v3.9.0...v3.10.0
 [3.9.0]: https://github.com/ManageIQ/rbvmomi2/compare/v3.8.0...v3.9.0
